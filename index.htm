@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="/style.css" />
+        <link
+            rel="shortcut icon"
+            href="/images/logo-mark.svg"
+            type="image/x-icon" />
+        <title>Ticket Generator</title>
+    </head>
+    <body>
+        <div class="image-cntainer">
+            <div class="svg-img">
+                <img src="/images/pattern-lines.svg" alt />
+            </div>
+            <div class="svg-img">
+                <img src="/images/pattern-squiggly-line-top.svg" alt />
+            </div>
+            <div class="svg-img">
+                <img
+                    src="/images/pattern-squiggly-line-bottom-mobile-tablet.svg"
+                    alt />
+            </div>
+            <div class="svg-img">
+                <img src="/images/pattern-circle.svg" alt />
+            </div>
+
+            <div class="svg-img">
+                <img src="/images/pattern-circle.svg" alt />
+            </div>
+
+            <div class="content-container" >
+                <div id="form-content" class="form-content" style="display: none;">
+                    <img src="/images/logo-full.svg" alt="" class="logo">
+                    <div class="heading">
+                        <h1>your jorney to coding conf 2025 <br> starats Here!</h1>
+                        <p>Secure your spot at next yesr's biggest coding conference.</p>
+                    </div>
+                    <form action="#" id="ticket-form">
+                        <div class="form-item">
+                            <label for="file-input">upload Avatar</label>
+                            <div id="drop-area" class="upload-box">
+                                <input type="file" name="" id="file-input" class="file-input" accept="image/png image/jpeg">
+                                <img src="/images/icon-upload.svg" alt="" id="uploaded-image" class="uploaded-image">
+                                <div id="massege-action" class="massege-action">
+                                    drag and drop or click to upload
+                                </div>
+                                <div id="file-action" class="file-action">
+                                    <button type="button" id="remove-image">Remove image</button>
+                                    <button type="button" id="change-image">Change image</button>
+                                </div>
+                            </div>
+                             <p id="uploaded-hint" class="uploaded-hint">
+                                <img src="/images/icon-info.svg" alt="">
+                                Upload your photo (JPG or PNG, max size:500kb )
+                             </p>
+
+                        </div>
+
+                        <div class="form-item">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" name="" id="full-name" class="required">
+                            <p class="text-hint ">
+                                <img src="/images/icon-info.svg" alt="">
+                                Please enter your full name
+                            </p>
+                        </div>
+                        <div class="form-item">
+                            <label for="email">Email Adress</label>
+                            <input type="text" name="" id="email" class="required">
+                            <p class="text-hint ">
+                                <img src="/images/icon-info.svg" alt="">
+                                Please enter a valid email adress
+                            </p>
+                        </div>
+                        <div class="form-item">
+                            <label for="github">Github Username</label>
+                            <input type="text" name="" id="github" class="required">
+                            <p class="text-hint ">
+                                <img src="/images/icon-info.svg" alt="">
+                                  Please enter a valid username
+                            </p>
+                        </div>
+                         <button type="submit" id="generate-ticket" class="generate-ticket">
+                                           Generate Ticket
+                         </button>
+                    </form>
+                </div>
+
+                <!-- display data -->
+
+                <div id="display-data" class="dispaly-data" style="display:block;">
+                     <img src="/images/logo-full.svg" alt="" class="logo">
+                     <div class="headings">
+                        <h1>Congrats, <span id="header-name" class="gradient-text">! Your Ticket  is ready</span></h1>
+                        <p>we've emailed your ticket to<span id="dispaly-email" class="header-email">
+
+                        </span> and will send upadates in the run up to the event.</p>
+                     </div>
+
+                     <div class="ticket-container">
+                        <div class="logo">
+                            <img src="/images/logo-mark.svg" alt="">
+                            coding conf
+                        </div>
+                        <p class="date">jan,31,2025 /Mogadishu ,Somalia</p>
+
+                        <!-- ticket -user  -->
+                         <div class="ticket-user">
+                            <img src="/images/icon-github.svg" alt="" id="display-image">
+                            <div class="user-info">
+                                <span id="display-name">fgfdhg</span>
+                                <div class="github-username">
+                                    <img src="/images/icon-github.svg" alt="">
+                                    <span id="display-github">xcgvxcvdfgfg</span>
+                                </div>
+                            </div>
+                         </div>
+                         <p class="ticket-number">#01405</p>
+                     </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="/app.js"></script>
+    </body>
+</html>

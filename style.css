@@ -1,0 +1,313 @@
+@import url("https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* neutral*/
+  --neutral-0: hsl(0, 0%, 100%);
+  --neutral-300: hsl(252, 6%, 83%);
+  --neutral-500: hsl(245, 15%, 58%);
+  --neutral-700: hsl(245, 19%, 35%);
+  --neutral-900: hsl(0, 0%, 5%);
+
+  /*orange*/
+  --orange-500: hsl(7, 88%, 67%);
+  --orange-700: hsl(7, 71%, 60%);
+
+  /*Gradıent*/
+  --Gradıent-text-start: hsl(7, 88%, 67%);
+  --Gradıent-text-end: hsl(0, 0%, 60%);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+body {
+  background-color: var(--neutral-900);
+  color: #fff;
+  min-height: 100vh;
+  font-family: "Inconsolata", monospace;
+}
+
+/* ---------------image-cntainer----------- */
+
+.image-cntainer {
+  background: url(/images/background-desktop.png);
+  width: 100%;
+  height: 100%;
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow-y: hidden;
+  display: grid;
+  place-content: center;
+}
+
+.svg-img {
+  position: absolute;
+}
+.svg-img:nth-child(1) {
+  width: 100%;
+}
+.svg-img:nth-of-type(1) img {
+  width: 100%;
+}
+.svg-img:nth-of-type(2) {
+  top: 100px;
+  right: 0;
+}
+.svg-img:nth-of-type(3) {
+  left: 0;
+  bottom: 0;
+}
+.svg-img:nth-of-type(4) {
+  top: 100px;
+  left: 100px;
+}
+.svg-img:nth-of-type(5) {
+  top: 50%;
+  right: 350px;
+}
+
+.heading {
+  text-align: center;
+}
+.heading h1 {
+  margin-bottom: 1.5rem;
+  font-size: 3rem;
+  font-weight: 700;
+}
+.heading p {
+  margin-bottom: 2rem;
+  font-size: 1.25rem;
+}
+
+.form-content .logo {
+  margin: 0 200px;
+}
+
+.form-item {
+  margin-bottom: 1.5rem;
+}
+.form-item label {
+  margin-bottom: 0.5rem;
+  display: block;
+}
+.form-item input {
+  background-color: hsl(245, 15%, 58%, 0.2);
+  backdrop-filter: blur(2px);
+  -wbkit-backdrop-filter: blur(2px) saturate(180%);
+  color: var(--neutral-0);
+  width: 100%;
+  padding: 1rem 0.5rem;
+  display: block;
+  border: 1px solid var(--neutral-300);
+  border-radius: 0.5rem;
+  transition: all 200ms ease;
+}
+.form-item input:hover {
+  background-color: hsla(246, 15%, 58%, 0.6);
+}
+
+.form-item input.error {
+  border: 1px solid var(--neutral-500);
+}
+
+.form-content .uploaded-hint {
+  color: var(--neutral-300);
+  font-size: 0.9rem;
+  display: flex;
+  gap: 0.5rem;
+}
+.form-item .uploaded-hint.error {
+  color: var(--orange-500);
+}
+
+.form-item .text-hint {
+  color: var(--neutral-300);
+  font-size: 0.9rem;
+  gap: 0.5rem;
+
+  display: none;
+  padding-top: 10px;
+}
+.form-item .text-hint.error {
+  display: flex;
+  color: var(--orange-500);
+}
+
+.form-item .upload-box {
+  cursor: pointer;
+  background-color: hsla(246, 15%, 58%, 0.2);
+  backdrop-filter: blur(2px) sature(180%);
+  -wbkit-backdrop-filter: blur(2px) saturate(180%);
+  color: var(--neutral-300);
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  outline: 2px dashed var(--neutral-0);
+  border-radius: 0.5rem;
+  transition: all 200ms ease;
+  cursor: pointer;
+}
+
+.form-item .upload-box:hover {
+  background-color: hsla(246, 15%, 58%, 0.6);
+}
+.form-item .upload-box .file-input {
+  display: none;
+}
+.form-item .upload-box .uploaded-image {
+  background-color: var(--neutral-700);
+  width: 50px;
+  height: 50px;
+  margin-top: 0.5rem;
+  border: 1px solid var(--neutral-500);
+  border-radius: 0.5rem;
+  display: grid;
+  place-content: center;
+}
+.form-item .upload-box .uploaded-image img {
+  width: 50px;
+  height: 50x;
+  object-fit: cover;
+}
+.form-item .upload-box .massege-action.hide {
+  display: none;
+}
+
+/* .form-item .file-action button {
+  padding: 10px;
+  margin-top: 10px;
+  font-weight: 500;
+  transition: all 200ms ease;
+  cursor: pointer;
+  border-radius: 0.5rem;
+} */
+/* .form-item .file-action button:hover {
+  border: 2px solid red;
+} */
+
+form .generate-ticket {
+  width: 100%;
+  padding: 1rem ;
+  border-radius: 0.5rem;
+  font-size: 20px;
+  font-weight: 600;
+  background-color: rgb(124, 2, 218);
+  color: #fff;
+  cursor: pointer;
+  border: none;
+}
+form .generate-ticket:hover {
+background-color: red;
+}
+
+
+/* display data */
+
+.dispaly-data{
+  width: 90%;
+  max-width: 800px;
+  padding: 1rem;
+  margin: auto;
+  position: relative;
+  z-index: 20;
+}
+
+.dispaly-data .logo{
+  margin: 0 auto 2rem auto
+}
+
+.dispaly-data .headings{
+  margin-bottom: 6rem;
+}
+.dispaly-data .headings p {
+  padding-top: 15px;
+  
+}
+
+.dispaly-data .ticket-container{
+ background-color: var(--neutral-900);
+ background: url(/images/pattern-ticket.svg);
+ background-size: contain;
+ background-repeat: no-repeat;
+ aspect-ratio: 16/9;
+ max-width: 500px;
+ padding: 1rem;
+ margin: auto;
+ position: relative;
+ border-radius: .5rem;
+ 
+}
+.dispaly-data .ticket-container .logo{
+ 
+  margin-bottom: .5rem;
+  font-size: 2.75rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.dispaly-data .ticket-container .date{
+ 
+   color: var(--neutral-300);
+   padding-left: 3.5rem;
+   margin-bottom: 4rem;
+
+}
+.dispaly-data .ticket-container .ticket-user{
+ 
+ display: flex;
+ align-items: center;
+ gap: .5rem;
+
+}
+.dispaly-data .ticket-container .ticket-user img{
+ 
+width: 65px;
+border-radius: .75rem;
+
+}
+.dispaly-data .ticket-container .ticket-user #display-name{
+ 
+ font-size: 1.5rem;
+ font-weight: 600;
+
+}
+.dispaly-data .ticket-container .ticket-user .github-username{
+ display: flex;
+ align-items: center;
+ gap: .5rem;
+
+}
+.dispaly-data .ticket-container .ticket-user .github-username img{
+
+
+  width: 20px;
+
+}
+.dispaly-data .ticket-container .ticket-number{
+
+color: var(--neutral-300);
+ font-size: 40px;
+ position: absolute;
+ right: 0px;
+ top: 36%;
+transform: rotate(90deg);
+
+}
+
+
+@media (max-width:540px){
+  .svg-img:nth-of-type(2){
+    top: 50px;
+  }
+}
